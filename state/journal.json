@@ -40392,6 +40392,321 @@
         }
       },
       "pool_errors": {}
+    },
+    {
+      "date": "2026-12-07",
+      "portfolio_value": 10304.41194294264,
+      "cash": 10304.41194294264,
+      "n_open": 0,
+      "closes": {
+        "BTCUSDT": 46431.64,
+        "ETHUSDT": 1431.86,
+        "SOLUSDT": 61.21,
+        "AVAXUSDT": 5.686,
+        "LINKUSDT": 7.563,
+        "MATICUSDT": 0.4492,
+        "DOGEUSDT": 0.04905,
+        "XRPUSDT": 0.77,
+        "ADAUSDT": 0.12901,
+        "DOTUSDT": 0.521,
+        "ATOMUSDT": 1.151,
+        "NEARUSDT": 2.894,
+        "LTCUSDT": 34.66,
+        "TRXUSDT": 0.2646,
+        "BCHUSDT": 180.0,
+        "APTUSDT": 0.3672,
+        "UNIUSDT": 4.014,
+        "ARBUSDT": 0.1105,
+        "OPUSDT": 0.066,
+        "SUIUSDT": 0.585
+      },
+      "decisions": [
+        {
+          "symbol": "BTCUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "ETHUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "SOLUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "AVAXUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "LINKUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "MATICUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "DOGEUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "XRPUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "ADAUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "DOTUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "ATOMUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "NEARUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "LTCUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "TRXUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "BCHUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "APTUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "UNIUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "ARBUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "OPUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        },
+        {
+          "symbol": "SUIUSDT",
+          "action": "hold",
+          "reason": "no_entry_signal"
+        }
+      ],
+      "fills": [],
+      "skipped": false,
+      "bh_btc_value": 6109.992622720938,
+      "bh_basket_value": 7387.137220108581,
+      "trend_timed_value": 9741.70162431335,
+      "selector_value": 9671.627988790027,
+      "stale_symbols": [
+        "MATICUSDT"
+      ],
+      "shadow_atr_stop_value": 9941.886029415664,
+      "shadow_btc200_value": 9889.998599811437,
+      "shadow_rsi15_value": 9210.84112104476,
+      "shadow_combo_value": 9217.118623449142,
+      "shadow_errors": {},
+      "context": {
+        "bar_date": "2026-12-06",
+        "dow": "Sunday",
+        "btc_trend": "below_both",
+        "btc_vol20": 0.9084926407303785,
+        "btc_vol20_bucket": "high",
+        "basket_ret20": -0.18123329465909063,
+        "basket_ret20_bucket": "<-10%",
+        "data_flags": {
+          "stale": [
+            "MATICUSDT"
+          ],
+          "gap200": []
+        },
+        "btc_close": 46431.64,
+        "btc_sma200": 70761.9847
+      },
+      "lines": {
+        "live_s18": {
+          "value": 10304.41194294264,
+          "n_open": 0,
+          "exposure": 0.0,
+          "signals": 0,
+          "entries": 0,
+          "exits": 0,
+          "blocked": {
+            "cap": 0,
+            "gate": 0,
+            "cash": 0,
+            "data": 0
+          },
+          "blocked_syms": [],
+          "n_fills": 0
+        },
+        "shadow_atr_stop": {
+          "value": 9941.886029415664,
+          "n_open": 0,
+          "exposure": 0.0,
+          "signals": 0,
+          "entries": 0,
+          "exits": 0,
+          "blocked": {
+            "cap": 0,
+            "gate": 0,
+            "cash": 0,
+            "data": 0
+          },
+          "blocked_syms": []
+        },
+        "shadow_btc200": {
+          "value": 9889.998599811437,
+          "n_open": 0,
+          "exposure": 0.0,
+          "signals": 0,
+          "entries": 0,
+          "exits": 0,
+          "blocked": {
+            "cap": 0,
+            "gate": 0,
+            "cash": 0,
+            "data": 0
+          },
+          "blocked_syms": []
+        },
+        "shadow_rsi15": {
+          "value": 9210.84112104476,
+          "n_open": 0,
+          "exposure": 0.0,
+          "signals": 0,
+          "entries": 0,
+          "exits": 0,
+          "blocked": {
+            "cap": 0,
+            "gate": 0,
+            "cash": 0,
+            "data": 0
+          },
+          "blocked_syms": []
+        },
+        "shadow_combo": {
+          "value": 9217.118623449142,
+          "n_open": 0,
+          "exposure": 0.0,
+          "signals": 0,
+          "entries": 0,
+          "exits": 0,
+          "blocked": {
+            "cap": 0,
+            "gate": 0,
+            "cash": 0,
+            "data": 0
+          },
+          "blocked_syms": []
+        },
+        "breakout_s21": {
+          "value": 10000.0,
+          "n_open": 0,
+          "exposure": 0.0,
+          "signals": 0,
+          "entries": 0,
+          "exits": 0,
+          "blocked": {
+            "cap": 0,
+            "gate": 0,
+            "cash": 0,
+            "data": 0
+          },
+          "blocked_syms": []
+        },
+        "xsec_mom_top3": {
+          "value": 6131.353434544768,
+          "n_open": 0,
+          "exposure": 0.0,
+          "signals": 0,
+          "entries": 0,
+          "exits": 0,
+          "blocked": {
+            "cap": 0,
+            "gate": 0,
+            "cash": 0,
+            "data": 0
+          },
+          "blocked_syms": []
+        },
+        "basket_sma50_band": {
+          "value": 9342.128372098954,
+          "n_open": 0,
+          "exposure": 0.0,
+          "signals": 0,
+          "entries": 0,
+          "exits": 0,
+          "blocked": {
+            "cap": 0,
+            "gate": 0,
+            "cash": 0,
+            "data": 0
+          },
+          "blocked_syms": []
+        },
+        "connors_guarded": {
+          "value": 9693.292927587114,
+          "n_open": 0,
+          "exposure": 0.0,
+          "signals": 0,
+          "entries": 0,
+          "exits": 0,
+          "blocked": {
+            "cap": 0,
+            "gate": 0,
+            "cash": 0,
+            "data": 0
+          },
+          "blocked_syms": []
+        },
+        "connors_exit_sma10": {
+          "value": 8814.199721006271,
+          "n_open": 0,
+          "exposure": 0.0,
+          "signals": 0,
+          "entries": 0,
+          "exits": 0,
+          "blocked": {
+            "cap": 0,
+            "gate": 0,
+            "cash": 0,
+            "data": 0
+          },
+          "blocked_syms": []
+        }
+      },
+      "pool_errors": {}
     }
   ],
   "open_positions": [],
@@ -41072,7 +41387,7 @@
         }
       ],
       "last_closes": {
-        "BTCUSDT": 43084.99
+        "BTCUSDT": 46431.64
       }
     },
     "bh_basket": {
@@ -41203,26 +41518,26 @@
         }
       ],
       "last_closes": {
-        "BTCUSDT": 43084.99,
-        "ETHUSDT": 1329.91,
-        "SOLUSDT": 56.62,
-        "AVAXUSDT": 5.36,
-        "LINKUSDT": 7.262,
+        "BTCUSDT": 46431.64,
+        "ETHUSDT": 1431.86,
+        "SOLUSDT": 61.21,
+        "AVAXUSDT": 5.686,
+        "LINKUSDT": 7.563,
         "MATICUSDT": 0.4492,
-        "DOGEUSDT": 0.04448,
-        "XRPUSDT": 0.738,
-        "ADAUSDT": 0.12237,
-        "DOTUSDT": 0.511,
-        "ATOMUSDT": 0.997,
-        "NEARUSDT": 2.79,
-        "LTCUSDT": 32.24,
-        "TRXUSDT": 0.256,
-        "BCHUSDT": 160.0,
-        "APTUSDT": 0.3146,
-        "UNIUSDT": 3.771,
-        "ARBUSDT": 0.1023,
-        "OPUSDT": 0.062,
-        "SUIUSDT": 0.5596
+        "DOGEUSDT": 0.04905,
+        "XRPUSDT": 0.77,
+        "ADAUSDT": 0.12901,
+        "DOTUSDT": 0.521,
+        "ATOMUSDT": 1.151,
+        "NEARUSDT": 2.894,
+        "LTCUSDT": 34.66,
+        "TRXUSDT": 0.2646,
+        "BCHUSDT": 180.0,
+        "APTUSDT": 0.3672,
+        "UNIUSDT": 4.014,
+        "ARBUSDT": 0.1105,
+        "OPUSDT": 0.066,
+        "SUIUSDT": 0.585
       }
     },
     "trend_timed_btc": {
