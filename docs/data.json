@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29T07:32:12+00:00",
+  "generated_at": "2026-12-30T06:59:01+00:00",
   "start_date": "2026-04-21",
   "starting_capital": 10000.0,
   "test_days": 90,
   "metrics": {
-    "days_elapsed": 243,
+    "days_elapsed": 244,
     "total_return_pct": 3.044119429426395,
-    "cagr_pct": 4.607209057689454,
-    "sharpe": 0.4730082320827861,
+    "cagr_pct": 4.587900399076705,
+    "sharpe": 0.47203336538401314,
     "max_dd_pct": 7.446340412387456,
-    "calmar": 0.6187212513176368,
+    "calmar": 0.6161282113082615,
     "win_rate_pct": 56.36363636363636,
     "profit_factor": 1.165575177681843,
     "trades": 55,
@@ -18,24 +18,24 @@
     "portfolio_value": 10304.41194294264,
     "cash": 10304.41194294264,
     "n_open": 0,
-    "invested_share_avg": 0.09735711360765097,
-    "days_fully_in_cash": 164
+    "invested_share_avg": 0.09695646704959479,
+    "days_fully_in_cash": 165
   },
   "bh_btc_metrics": {
-    "value": 6451.601916483926,
-    "total_return_pct": -35.483980835160736,
-    "cagr_pct": -48.226239205872545,
-    "sharpe": -1.1406050984546687,
+    "value": 6327.840445606114,
+    "total_return_pct": -36.721595543938854,
+    "cagr_pct": -49.56897367398857,
+    "sharpe": -1.197701069562585,
     "max_dd_pct": 50.2627985733495,
-    "calmar": -0.9594817752834641
+    "calmar": -0.9861960551530291
   },
   "bh_basket_metrics": {
-    "value": 7148.215306111668,
-    "total_return_pct": -28.517846938883316,
-    "cagr_pct": -39.60563313691993,
-    "sharpe": -0.6573277271620496,
+    "value": 7107.564608632028,
+    "total_return_pct": -28.924353913679724,
+    "cagr_pct": -39.99479471913473,
+    "sharpe": -0.6713314842903653,
     "max_dd_pct": 50.745120690080505,
-    "calmar": -0.780481602927036
+    "calmar": -0.7881505487670026
   },
   "backtest_baseline": {
     "cagr_pct": 13.39,
@@ -1511,6 +1511,12 @@
       "connors": 10304.41194294264,
       "bh_btc": 6451.601916483926,
       "bh_basket": 7148.215306111668
+    },
+    {
+      "date": "2026-12-30",
+      "connors": 10304.41194294264,
+      "bh_btc": 6327.840445606114,
+      "bh_basket": 7107.564608632028
     }
   ],
   "open_positions": [],
@@ -2212,70 +2218,70 @@
     {
       "name": "shadow_atr_stop",
       "start_date": "2026-10-16",
-      "days": 74,
+      "days": 75,
       "value": 9941.886029415664,
       "return_pct": -0.5811397058433587,
-      "sharpe": -0.2015684669444035,
+      "sharpe": -0.20022001916956506,
       "max_dd_pct": 5.817368712847858,
       "closed_trades": 20,
       "connors_return_pct": -3.4744821718745045,
-      "connors_sharpe": -1.346291869965561,
+      "connors_sharpe": -1.3372422033620728,
       "connors_max_dd_pct": 6.952415900268412,
       "error": null
     },
     {
       "name": "shadow_btc200",
       "start_date": "2026-10-16",
-      "days": 74,
+      "days": 75,
       "value": 9889.998599811437,
       "return_pct": -1.1000140018856297,
-      "sharpe": -0.6528307933152796,
+      "sharpe": -0.6484589353952609,
       "max_dd_pct": 3.0679820394969104,
       "closed_trades": 19,
       "connors_return_pct": -3.4744821718745045,
-      "connors_sharpe": -1.346291869965561,
+      "connors_sharpe": -1.3372422033620728,
       "connors_max_dd_pct": 6.952415900268412,
       "error": null
     },
     {
       "name": "shadow_rsi15",
       "start_date": "2026-10-16",
-      "days": 74,
+      "days": 75,
       "value": 9210.84112104476,
       "return_pct": -7.891588789552406,
-      "sharpe": -1.9225688146753237,
+      "sharpe": -1.9095797634632772,
       "max_dd_pct": 11.67593596132641,
       "closed_trades": 29,
       "connors_return_pct": -3.4744821718745045,
-      "connors_sharpe": -1.346291869965561,
+      "connors_sharpe": -1.3372422033620728,
       "connors_max_dd_pct": 6.952415900268412,
       "error": null
     },
     {
       "name": "shadow_combo",
       "start_date": "2026-10-16",
-      "days": 74,
+      "days": 75,
       "value": 9217.118623449142,
       "return_pct": -7.828813765508579,
-      "sharpe": -1.8039514049246643,
+      "sharpe": -1.7917782080349067,
       "max_dd_pct": 12.166236280790166,
       "closed_trades": 25,
       "connors_return_pct": -3.4744821718745045,
-      "connors_sharpe": -1.346291869965561,
+      "connors_sharpe": -1.3372422033620728,
       "connors_max_dd_pct": 6.952415900268412,
       "error": null
     }
   ],
   "pool": {
     "available": true,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "lines": [
       {
         "id": "shadow_atr_stop",
         "verdict": "KEEP",
         "rule": "KEEP",
         "tier": "usable",
-        "holm_adjusted_p": 0.9982
+        "holm_adjusted_p": 0.986203
       },
       {
         "id": "shadow_btc200",
@@ -2310,7 +2316,7 @@
         "verdict": "HARD-KILL",
         "rule": "HARD-KILL",
         "tier": "insufficient",
-        "holm_adjusted_p": 0.022396
+        "holm_adjusted_p": 0.028794
       },
       {
         "id": "basket_sma50_band",
@@ -2331,7 +2337,7 @@
         "verdict": "KEEP",
         "rule": "KEEP",
         "tier": "usable",
-        "holm_adjusted_p": 0.405919
+        "holm_adjusted_p": 0.372326
       }
     ]
   }
